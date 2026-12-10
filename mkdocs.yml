@@ -1,5 +1,6 @@
 site_name: LasagnaStack
 site_description: An AI pipeline that turns raw video clips into an editable CapCut project for short-form reel editing.
+site_url: https://lasagnastack.jyjwong.com/
 repo_name: jyjulianwong/lasagnastack
 repo_url: https://github.com/jyjulianwong/lasagnastack
 
@@ -45,6 +46,14 @@ extra_css:
 
 plugins:
   - search
+  - llmstxt:
+      full_output: llms-full.txt
+      markdown_description: |
+        An AI pipeline that turns raw video clips into an editable CapCut project for short-form reel editing. Seven stages: ingest, analyse, direct, critique loop, enhance, render, post caption. Install via Homebrew or PyPI (`lasagnastack`).
+      sections:
+        Docs:
+          - index.md: Overview, installation, authentication and development setup
+          - ARCHITECTURE.md: Pipeline stages and code-level design
   - gen-files:
       scripts:
         - scripts/gen_ref_pages.py
